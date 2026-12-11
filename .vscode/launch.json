@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-GerenciadorAgendaApplication<com.javaproject-gerenciador-agenda>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.javaproject.gerenciador_agenda.GerenciadorAgendaApplication",
+            "projectName": "com.javaproject-gerenciador-agenda",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
